@@ -1,0 +1,198 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #061b16,
+        #104334,
+        #061b16
+    );
+
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    padding: 40px 25px;
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 1.5s ease;
+}
+
+/* CHRISTMAS ICON */
+
+.christmas-icon {
+    font-size: 85px;
+    animation: glow 2s infinite alternate;
+    margin-bottom: 15px;
+}
+
+/* HEADINGS */
+
+.welcome {
+    color: #d8c18a;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 68px);
+    color: #f8d77a;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px #d8a83e;
+}
+
+h2 {
+    font-size: clamp(22px, 5vw, 32px);
+    font-weight: normal;
+    color: #ffffff;
+}
+
+/* DIVIDER */
+
+.divider {
+    width: 100px;
+    height: 2px;
+    background: #d8b65d;
+    margin: 30px auto;
+}
+
+/* MESSAGE */
+
+.message {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e8eee9;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+button {
+    background: #d8b65d;
+    color: #102b20;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffe49b;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #d8b65d;
+}
+
+/* COMPANY NAME */
+
+.company {
+    margin-top: 45px;
+}
+
+.company h3 {
+    color: #f8d77a;
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+.company p {
+    color: #d8c18a;
+    font-size: 12px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #d5ddd7;
+}
+
+/* SNOW */
+
+#snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.snow {
+    position: absolute;
+    top: -20px;
+    color: white;
+    animation: snowfall linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+/* ANIMATIONS */
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px gold;
+    }
+
+    to {
+        text-shadow: 0 0 35px gold;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 10px;
+    }
+
+    .christmas-icon {
+        font-size: 65px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+}
